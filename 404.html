@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--timestamp=1797998648-->
+<!--timestamp=1798048652-->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="/theme.css">
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400&display=swap" rel="stylesheet">
   <link rel="icon" href="https://released.info/assets/img/technologies/spark/spark.ico" type="image/svg+xml">
   <title>released.info - Page not found</title>
@@ -25,13 +25,31 @@
               </span>
             </div>
             <div class="white-box">
-              404<br>Page not found
+              <span>404<br><span id="not-found-title">Page not found</span></span>
             </div>
           </div>
         </div>
       </div>
     </section>
   </main>
+  <!-- GitHub Pages serves this one page for every missing address: show it in the language of the address -->
+  <script>
+    (function () {
+      var texts = {"de":{"\/contact.html":"Kontakt","\/faq.html":"H\u00E4ufige Fragen","\/mission.html":"Mission","\/privacy.html":"Datenschutzerkl\u00E4rung","\/terms.html":"Nutzungsbedingungen","back":"Zur\u00FCck","https:\/\/blog.released.info\/":"Blog","tag":"de","text":"Etwas ist schiefgelaufen","title":"Seite nicht gefunden"},"es":{"\/contact.html":"Contacto","\/faq.html":"Preguntas frecuentes","\/mission.html":"Misi\u00F3n","\/privacy.html":"Pol\u00EDtica de privacidad","\/terms.html":"Condiciones de uso","back":"Volver","https:\/\/blog.released.info\/":"Blog","tag":"es","text":"Algo ha salido mal","title":"P\u00E1gina no encontrada"},"fi":{"\/contact.html":"Yhteystiedot","\/faq.html":"Usein kysytty\u00E4","\/mission.html":"Missio","\/privacy.html":"Tietosuojak\u00E4yt\u00E4nt\u00F6","\/terms.html":"K\u00E4ytt\u00F6ehdot","back":"Takaisin","https:\/\/blog.released.info\/":"Blogi","tag":"fi","text":"Jokin meni pieleen","title":"Sivua ei l\u00F6ytynyt"},"fr":{"\/contact.html":"Contact","\/faq.html":"Questions fr\u00E9quentes","\/mission.html":"Mission","\/privacy.html":"Politique de confidentialit\u00E9","\/terms.html":"Conditions d\u2019utilisation","back":"Retour","https:\/\/blog.released.info\/":"Blog","tag":"fr","text":"Une erreur s\u2019est produite","title":"Page introuvable"},"id":{"\/contact.html":"Kontak","\/faq.html":"Pertanyaan umum","\/mission.html":"Misi","\/privacy.html":"Kebijakan privasi","\/terms.html":"Ketentuan penggunaan","back":"Kembali","https:\/\/blog.released.info\/":"Blog","tag":"id","text":"Terjadi kesalahan","title":"Halaman tidak ditemukan"},"it":{"\/contact.html":"Contatti","\/faq.html":"Domande frequenti","\/mission.html":"Missione","\/privacy.html":"Informativa sulla privacy","\/terms.html":"Termini di utilizzo","back":"Torna indietro","https:\/\/blog.released.info\/":"Blog","tag":"it","text":"Qualcosa \u00E8 andato storto","title":"Pagina non trovata"},"ja":{"\/contact.html":"\u304A\u554F\u3044\u5408\u308F\u305B","\/faq.html":"\u3088\u304F\u3042\u308B\u8CEA\u554F","\/mission.html":"\u30DF\u30C3\u30B7\u30E7\u30F3","\/privacy.html":"\u30D7\u30E9\u30A4\u30D0\u30B7\u30FC\u30DD\u30EA\u30B7\u30FC","\/terms.html":"\u5229\u7528\u898F\u7D04","back":"\u623B\u308B","https:\/\/blog.released.info\/":"\u30D6\u30ED\u30B0","tag":"ja","text":"\u554F\u984C\u304C\u767A\u751F\u3057\u307E\u3057\u305F","title":"\u30DA\u30FC\u30B8\u304C\u898B\u3064\u304B\u308A\u307E\u305B\u3093"},"ko":{"\/contact.html":"\uBB38\uC758\uD558\uAE30","\/faq.html":"\uC790\uC8FC \uBB3B\uB294 \uC9C8\uBB38","\/mission.html":"\uBBF8\uC158","\/privacy.html":"\uAC1C\uC778\uC815\uBCF4 \uCC98\uB9AC\uBC29\uCE68","\/terms.html":"\uC774\uC6A9 \uC57D\uAD00","back":"\uB3CC\uC544\uAC00\uAE30","https:\/\/blog.released.info\/":"\uBE14\uB85C\uADF8","tag":"ko","text":"\uBB38\uC81C\uAC00 \uBC1C\uC0DD\uD588\uC2B5\uB2C8\uB2E4","title":"\uD398\uC774\uC9C0\uB97C \uCC3E\uC744 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4"},"nl":{"\/contact.html":"Contact","\/faq.html":"Veelgestelde vragen","\/mission.html":"Missie","\/privacy.html":"Privacybeleid","\/terms.html":"Gebruiksvoorwaarden","back":"Ga terug","https:\/\/blog.released.info\/":"Blog","tag":"nl","text":"Er is iets misgegaan","title":"Pagina niet gevonden"},"no":{"\/contact.html":"Kontakt","\/faq.html":"Vanlige sp\u00F8rsm\u00E5l","\/mission.html":"Form\u00E5l","\/privacy.html":"Personvernerkl\u00E6ring","\/terms.html":"Vilk\u00E5r for bruk","back":"G\u00E5 tilbake","https:\/\/blog.released.info\/":"Blogg","tag":"nb","text":"Noe gikk galt","title":"Siden ble ikke funnet"},"pl":{"\/contact.html":"Kontakt","\/faq.html":"Najcz\u0119stsze pytania","\/mission.html":"Misja","\/privacy.html":"Polityka prywatno\u015Bci","\/terms.html":"Warunki korzystania","back":"Wr\u00F3\u0107","https:\/\/blog.released.info\/":"Blog","tag":"pl","text":"Co\u015B posz\u0142o nie tak","title":"Nie znaleziono strony"},"pt":{"\/contact.html":"Contacto","\/faq.html":"Perguntas frequentes","\/mission.html":"Miss\u00E3o","\/privacy.html":"Pol\u00EDtica de privacidade","\/terms.html":"Termos de utiliza\u00E7\u00E3o","back":"Voltar","https:\/\/blog.released.info\/":"Blog","tag":"pt","text":"Algo correu mal","title":"P\u00E1gina n\u00E3o encontrada"},"ru":{"\/contact.html":"\u041A\u043E\u043D\u0442\u0430\u043A\u0442\u044B","\/faq.html":"\u0427\u0430\u0441\u0442\u044B\u0435 \u0432\u043E\u043F\u0440\u043E\u0441\u044B","\/mission.html":"\u041C\u0438\u0441\u0441\u0438\u044F","\/privacy.html":"\u041F\u043E\u043B\u0438\u0442\u0438\u043A\u0430 \u043A\u043E\u043D\u0444\u0438\u0434\u0435\u043D\u0446\u0438\u0430\u043B\u044C\u043D\u043E\u0441\u0442\u0438","\/terms.html":"\u0423\u0441\u043B\u043E\u0432\u0438\u044F \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u043D\u0438\u044F","back":"\u0412\u0435\u0440\u043D\u0443\u0442\u044C\u0441\u044F \u043D\u0430\u0437\u0430\u0434","https:\/\/blog.released.info\/":"\u0411\u043B\u043E\u0433","tag":"ru","text":"\u0427\u0442\u043E-\u0442\u043E \u043F\u043E\u0448\u043B\u043E \u043D\u0435 \u0442\u0430\u043A","title":"\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u0430 \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u0430"},"sv":{"\/contact.html":"Kontakt","\/faq.html":"Vanliga fr\u00E5gor","\/mission.html":"Uppdrag","\/privacy.html":"Integritetspolicy","\/terms.html":"Anv\u00E4ndarvillkor","back":"G\u00E5 tillbaka","https:\/\/blog.released.info\/":"Blogg","tag":"sv","text":"N\u00E5got gick fel","title":"Sidan hittades inte"},"tr":{"\/contact.html":"\u0130leti\u015Fim","\/faq.html":"S\u0131k sorulan sorular","\/mission.html":"Misyon","\/privacy.html":"Gizlilik politikas\u0131","\/terms.html":"Kullan\u0131m ko\u015Fullar\u0131","back":"Geri d\u00F6n","https:\/\/blog.released.info\/":"Blog","tag":"tr","text":"Bir \u015Feyler ters gitti","title":"Sayfa bulunamad\u0131"},"uk":{"\/contact.html":"\u041A\u043E\u043D\u0442\u0430\u043A\u0442\u0438","\/faq.html":"\u041F\u043E\u0448\u0438\u0440\u0435\u043D\u0456 \u0437\u0430\u043F\u0438\u0442\u0430\u043D\u043D\u044F","\/mission.html":"\u041C\u0456\u0441\u0456\u044F","\/privacy.html":"\u041F\u043E\u043B\u0456\u0442\u0438\u043A\u0430 \u043A\u043E\u043D\u0444\u0456\u0434\u0435\u043D\u0446\u0456\u0439\u043D\u043E\u0441\u0442\u0456","\/terms.html":"\u0423\u043C\u043E\u0432\u0438 \u0432\u0438\u043A\u043E\u0440\u0438\u0441\u0442\u0430\u043D\u043D\u044F","back":"\u041F\u043E\u0432\u0435\u0440\u043D\u0443\u0442\u0438\u0441\u044F \u043D\u0430\u0437\u0430\u0434","https:\/\/blog.released.info\/":"\u0411\u043B\u043E\u0433","tag":"uk","text":"\u0429\u043E\u0441\u044C \u043F\u0456\u0448\u043B\u043E \u043D\u0435 \u0442\u0430\u043A","title":"\u0421\u0442\u043E\u0440\u0456\u043D\u043A\u0443 \u043D\u0435 \u0437\u043D\u0430\u0439\u0434\u0435\u043D\u043E"},"vi":{"\/contact.html":"Li\u00EAn h\u1EC7","\/faq.html":"C\u00E2u h\u1ECFi th\u01B0\u1EDDng g\u1EB7p","\/mission.html":"S\u1EE9 m\u1EC7nh","\/privacy.html":"Ch\u00EDnh s\u00E1ch quy\u1EC1n ri\u00EAng t\u01B0","\/terms.html":"\u0110i\u1EC1u kho\u1EA3n s\u1EED d\u1EE5ng","back":"Quay l\u1EA1i","https:\/\/blog.released.info\/":"Blog","tag":"vi","text":"\u0110\u00E3 x\u1EA3y ra l\u1ED7i","title":"Kh\u00F4ng t\u00ECm th\u1EA5y trang"},"zh":{"\/contact.html":"\u8054\u7CFB\u6211\u4EEC","\/faq.html":"\u5E38\u89C1\u95EE\u9898","\/mission.html":"\u4F7F\u547D","\/privacy.html":"\u9690\u79C1\u653F\u7B56","\/terms.html":"\u4F7F\u7528\u6761\u6B3E","back":"\u8FD4\u56DE","https:\/\/blog.released.info\/":"\u535A\u5BA2","tag":"zh-Hans","text":"\u51FA\u9519\u4E86","title":"\u9875\u9762\u672A\u627E\u5230"}};
+      var text = texts[location.pathname.split('/')[1]];
+      if (!text) {
+        return;
+      }
+      document.documentElement.lang = text.tag;
+      document.title = 'released.info - ' + text.title;
+      Object.keys(text).forEach(function (key) {
+        var element = document.getElementById('not-found-' + key);
+        if (element) {
+          element.textContent = text[key];
+        }
+      });
+    })();
+  </script>
 </body>
 
 </html>
